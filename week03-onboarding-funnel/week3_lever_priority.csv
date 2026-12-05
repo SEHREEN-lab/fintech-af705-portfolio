@@ -1,0 +1,7 @@
+lever,people_at_stage,current_conv_%,target_conv_%,extra_ACTIVE,extra_revenue_12m_PKR,effort_1to5,priority_score
+A. Fix Android selfie regression (restore pre-week-7 rate),6141,51.4,74.6,454,1633852,2,816926.0
+"E. Funding nudge after account opening (+4 pp, everyone)",7060,55.7,59.7,205,736954,2,368477.0
+C. Tier-3 CNIC capture: compress + queue uploads (+8 pp),5110,58.6,66.6,89,320593,3,106864.0
+"B. OTP redundancy: backup SMS gateway / voice OTP (Network C, wk 5)",351,32.8,87.7,44,156853,3,52284.0
+D. Manual-review SLA 24h + status updates (+12 pp),519,59.5,71.5,22,79090,2,39545.0
+"F. Assisted retry for NADRA data mismatch, age 45+ (+6 pp)",860,76.4,82.4,22,78319,3,26106.0

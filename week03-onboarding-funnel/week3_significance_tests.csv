@@ -1,0 +1,5 @@
+test,Android,iOS,diff_pp,p_value,Tier 3,Tier 1-2,Female,Male,Paid social,Referral
+Selfie step: Android vs iOS,61.1,91.7,-30.6,0.0,,,,,,
+CNIC step: Tier 3 vs the rest,,,-14.8,0.0,58.6,73.3,,,,
+Funding step: women vs men,,,-11.0,0.0,,,47.8,58.8,,
+Install -> ACTIVE: Paid social vs Referral,,,-12.9,0.0,,,,,4.8,17.7

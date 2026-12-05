@@ -1,0 +1,11 @@
+stage,people,step_conversion_%,cumulative_%,dropped_here,step_dropoff_%,share_of_all_losses_%
+1. Installed app,30000,,100.0,,,
+2. Started sign-up,21857,72.9,72.9,8143,27.1,30.0
+3. Verified phone (OTP),18620,85.2,62.1,3237,14.8,11.9
+4. Captured CNIC,12900,69.3,43.0,5720,30.7,21.1
+5. Passed selfie / liveness,8606,66.7,28.7,4294,33.3,15.8
+6. NADRA verified,7381,85.8,24.6,1225,14.2,4.5
+7. Risk screening cleared,7171,97.2,23.9,210,2.8,0.8
+8. Account opened,7060,98.5,23.5,111,1.5,0.4
+9. First funding,3933,55.7,13.1,3127,44.3,11.5
+10. First transaction (ACTIVE),2851,72.5,9.5,1082,27.5,4.0
